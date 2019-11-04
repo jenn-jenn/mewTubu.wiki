@@ -1,5 +1,7 @@
 Welcome to the mewTubu wiki!
-* [MewTube]()
+
+[MewTube]()
+
 * [Schema](https://github.com/jenn-jenn/mewTubu/wiki/Schema)
 * [State Shape](https://github.com/jenn-jenn/mewTubu/wiki/State-Shape)
 * [MVP List](https://github.com/jenn-jenn/mewTubu/wiki/MVP-List)
