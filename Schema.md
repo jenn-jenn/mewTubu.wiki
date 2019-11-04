@@ -49,6 +49,20 @@
 + `belongs_to: :user` by `user_id`, references `users`
 + `belongs_to: :video` by `video_id`, references `videos`
 
+## **`dislikes`**
+
+| column_name  | data type | details               |
+|--------------|-----------|-----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null              |
+| `video_id`   | integer   | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
+
++ index on `[:video_id, :user_id], unique: true`
++ `belongs_to: :user` by `user_id`, references `users`
++ `belongs_to: :video` by `video_id`, references `videos`
+
 
 ## **`comments`**
 
