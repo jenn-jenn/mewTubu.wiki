@@ -58,6 +58,7 @@
         videoId: 1
       }
     },
+    dislikes: {},
     comments: {
       1: {
         id: 1,
