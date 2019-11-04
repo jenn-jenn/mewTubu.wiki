@@ -1,6 +1,6 @@
 # Database Schema
 
-`**## users**`
+`##**users**`
 
 | column_name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -19,7 +19,7 @@
 + `has_many: :videos`, references `videos`
 + `has_many: :comments`, references `comments`
 
-`**## videos**`
+`##**videos**`
 
 | column_name   | data type | details               		 |
 |---------------|-----------|--------------------------------|
@@ -35,7 +35,7 @@
 + `has_many: :comments` 
 + `has_many: :likers` 
 
-`**## likes**`
+`##**likes**`
 
 | column_name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -50,7 +50,7 @@
 + `belongs_to: :video` by `video_id`, references `videos`
 
 
-`**## comments**`
+`##**comments**`
 
 | column_name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -66,7 +66,7 @@
 + `belongs_to: :video` by `video_id`, references `videos`
 
 
-`**## search**`
+`##**search**`
 
 | column_name | data type | details               |
 |-------------|-----------|-----------------------|
