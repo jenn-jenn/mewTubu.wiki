@@ -29,6 +29,6 @@
 + `POST /api/likes` - like a video, AJAX call with data: {videoId}
 + `DELETE /api/likes` - unlike a video
 
-#### 'dislikes`
+#### `dislikes`
 + `POST /api/dislikes` - dislike a video, AJAX call with data: {videoId} 
 + `DELETE /api/dislikes` - un-dislike a video
