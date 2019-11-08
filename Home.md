@@ -1,6 +1,6 @@
 Welcome to the mewTubu wiki!
 
-[MewTube](https://agile-anchorage-31600.herokuapp.com/)
+[MewTube](https://mewtubu.herokuapp.com/)
 
 * [Schema](https://github.com/jenn-jenn/mewTubu/wiki/Schema)
 * [State Shape](https://github.com/jenn-jenn/mewTubu/wiki/State-Shape)
