@@ -84,8 +84,8 @@
     loading: true/false
   },
   errors: {
-    login: [],  
-    videoForm: ["Video description cannot be blank"]
+    session: [],  
+    video: ["Video description cannot be blank"]
   }, 
   session: {
     currentUserId: 1
