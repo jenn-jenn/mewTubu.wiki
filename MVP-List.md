@@ -23,6 +23,3 @@
 
 ### 7. Feature 4 - Search
 + Can search for videos
-
-### BONUS
-+ Subscibe - Subscriptions and subscribers
